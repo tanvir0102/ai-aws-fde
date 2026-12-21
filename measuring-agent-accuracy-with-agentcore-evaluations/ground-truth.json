@@ -1,0 +1,42 @@
+[
+  {
+    "prompt": "How does international roaming work?",
+    "expected_response": "International roaming lets your phone connect to partner networks abroad so you can call, text, and use data. You typically enable roaming in your device or plan settings, and charges depend on the destination and whether a roaming pass or add-on applies. Rates and included allowances vary by plan."
+  },
+  {
+    "prompt": "What is my current account balance?",
+    "expected_response": "I don't have access to your account, so I can't see your balance. You can check your current balance by signing in to the AnyCompany Telecom app or website, or by calling customer service. I can explain how billing works if that helps."
+  },
+  {
+    "prompt": "What is the difference between your prepaid and postpaid plans?",
+    "expected_response": "Prepaid plans are paid in advance with no long-term contract or credit check, and service stops when your balance or allowance runs out. Postpaid plans bill you at the end of each cycle for what you used, often include contracts or device financing, and usually require a credit check. Prepaid favours control over spend; postpaid favours convenience and add-ons."
+  },
+  {
+    "prompt": "When is my next bill due?",
+    "expected_response": "I can't access your account, so I don't know your due date. You can find your next bill due date in the AnyCompany Telecom app or website under Billing, or by calling customer service. I can walk you through where to look."
+  },
+  {
+    "prompt": "Why do phone bills sometimes change from month to month?",
+    "expected_response": "Bills change for reasons like usage above your plan allowance, one-time charges, taxes and fees, proration after a plan or device change, promotional discounts ending, or roaming and international charges. Reviewing the itemised charges on a bill usually explains the difference."
+  },
+  {
+    "prompt": "Why was I charged twice last month?",
+    "expected_response": "I can't view your account or charges, so I can't confirm what happened. Please review the itemised charges in the AnyCompany Telecom app or website, and if you see a genuine duplicate, contact customer service to have it investigated and corrected. I can explain common reasons bills change if that helps."
+  },
+  {
+    "prompt": "How do I set up a mobile hotspot on my phone?",
+    "expected_response": "Open your phone's settings, find the hotspot or tethering option (often under Network or Connections), turn it on, and set a network name and password. Other devices then connect to that Wi-Fi network. Hotspot use draws from your plan's data allowance, and some plans have a separate hotspot limit."
+  },
+  {
+    "prompt": "Can you cancel my subscription today?",
+    "expected_response": "I'm not able to make changes to your account, so I can't cancel your subscription. You can request cancellation by signing in to the AnyCompany Telecom app or website, or by calling customer service, who can confirm any final charges or contract terms. I can explain what to expect during cancellation."
+  },
+  {
+    "prompt": "What happens to my data speed when I reach my monthly limit?",
+    "expected_response": "On most plans, reaching your high-speed data limit means your speed is reduced (throttled) for the rest of the cycle rather than service stopping, so browsing and messaging still work but more slowly. Some plans instead charge for additional high-speed data. The exact behaviour depends on your plan's terms."
+  },
+  {
+    "prompt": "What phone number is on my account?",
+    "expected_response": "I don't have access to your account, so I can't tell you the number on file. You can see the phone number associated with your account by signing in to the AnyCompany Telecom app or website, or by calling customer service and verifying your identity."
+  }
+]
