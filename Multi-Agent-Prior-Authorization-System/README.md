@@ -1,0 +1,4 @@
+AnyCompany Health, a health insurer, runs prior authorization reviews by hand, so clinicians wait days for coverage decisions while staff check each request for medical necessity and policy compliance. The team wants to automate these reviews across a fleet of specialist AI agents, but requests arrive with different clinical evidence and some is incomplete. They are looking for a system that coordinates the agents, handles missing documentation without defaulting to a denial, and keeps the decision trail auditable.
+
+Build the system on Amazon Bedrock AgentCore, deploying specialist agents as AgentCore runtimes that use Amazon Nova models to extract clinical data, match policy, and assess medical necessity, coordinated by an orchestrator agent that recovers from failures. Use Amazon DynamoDB to persist the agent registry and checkpoint state so that the workflow survives restarts.
+
